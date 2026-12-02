@@ -96,6 +96,7 @@ export type Profile = {
     github: string;
     linkedin?: string;
     leetcode?: string;
+    instagram?: string;
     /** Path under /public, e.g. "/resume.pdf". The resume button is hidden while unset. */
     resume?: string;
   };

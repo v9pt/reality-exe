@@ -37,6 +37,7 @@ export const profile: Profile = {
     github: "https://github.com/v9pt",
     linkedin: "https://www.linkedin.com/in/kaunzaifa",
     leetcode: "https://leetcode.com/u/v9pt/",
+    instagram: "https://www.instagram.com/v9pt/",
     // resume: "/resume.pdf",  ← drop a PDF in /public and uncomment to show the button
   },
 };

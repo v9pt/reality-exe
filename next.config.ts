@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import path from "node:path";
+import { socialRedirects } from "./src/lib/socials";
 
 const nextConfig: NextConfig = {
   // Pin the root so a lockfile in a parent folder is never picked up.
@@ -9,6 +10,9 @@ const nextConfig: NextConfig = {
   // No floating Next.js badge in development; errors still show in the overlay.
   devIndicators: false,
   poweredByHeader: false,
+  async redirects() {
+    return socialRedirects();
+  },
   async headers() {
     return [
       {
